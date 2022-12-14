@@ -11,8 +11,8 @@
 
 ### File Formats
 
-- [JSON](https://www.json.org/)
 - [YAML](https://yaml.org/)
+- [JSON](https://www.json.org/)
 
 ### [OpenAPI Initiative](https://www.openapis.org/)
 
