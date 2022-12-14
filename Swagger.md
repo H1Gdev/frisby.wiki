@@ -21,7 +21,9 @@
 ## Tools
 
 - [Swagger Editor](https://swagger.io/tools/swagger-editor/)
+  - Editor
 - [Swagger UI](https://swagger.io/tools/swagger-ui/)
+  - Documentation Visualizer
 - [Swagger Codegen](https://swagger.io/tools/swagger-codegen/)
-
+  - Code Generator
 
