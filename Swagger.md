@@ -5,6 +5,11 @@
 - [OAS Latest](https://swagger.io/specification/)
 - [OAS 2.0](https://swagger.io/specification/v2/)
 
+### File Format
+
+- [JSON](https://www.json.org/)
+- [YAML](https://yaml.org/)
+
 ### [OpenAPI Initiative](https://www.openapis.org/)
 
 - [GitHub](https://github.com/OAI)
