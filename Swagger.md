@@ -2,10 +2,14 @@
 
 ## OpenAPI Specification
 
+- REST APIs
+
+### Versions
+
 - [OAS Latest](https://swagger.io/specification/)
 - [OAS 2.0](https://swagger.io/specification/v2/)
 
-### File Format
+### File Formats
 
 - [JSON](https://www.json.org/)
 - [YAML](https://yaml.org/)
