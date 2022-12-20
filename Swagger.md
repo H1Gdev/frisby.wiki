@@ -1,6 +1,6 @@
 # [Swagger](https://swagger.io/)
 
-## OpenAPI Specification
+## OpenAPI Specification (OAS)
 
 - REST APIs
 
