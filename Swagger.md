@@ -17,6 +17,11 @@
   - [Version 1.2](https://yaml.org/spec/1.2/spec.html)
 - [JSON](https://www.json.org/)
 
+### Schemas
+
+- [OAS Latest](https://swagger.io/specification/#schema)
+- [OAS 2.0](https://swagger.io/specification/v2/#schema)
+
 ### [OpenAPI Initiative](https://www.openapis.org/)
 
 - [GitHub](https://github.com/OAI)
