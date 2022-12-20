@@ -30,8 +30,10 @@
 
 - [Swagger Editor](https://swagger.io/tools/swagger-editor/)
   - Editor
+  - [GitHub](https://github.com/swagger-api/swagger-editor)
 - [Swagger UI](https://swagger.io/tools/swagger-ui/)
   - Documentation Visualizer
+  - [GitHub](https://github.com/swagger-api/swagger-ui)
 - [Swagger Codegen](https://swagger.io/tools/swagger-codegen/)
   - Code Generator
-
+  - [GitHub](https://github.com/swagger-api/swagger-codegen)
