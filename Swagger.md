@@ -14,6 +14,7 @@
 ### Formats
 
 - [YAML](https://yaml.org/)
+  - [Version 1.2](https://yaml.org/spec/1.2/spec.html)
 - [JSON](https://www.json.org/)
 
 ### [OpenAPI Initiative](https://www.openapis.org/)
