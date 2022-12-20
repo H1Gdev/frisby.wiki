@@ -6,6 +6,8 @@
 
 ### Versions
 
+`OAS` is versioned using [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html).
+
 - [OAS Latest](https://swagger.io/specification/)
 - [OAS 2.0](https://swagger.io/specification/v2/)
 
