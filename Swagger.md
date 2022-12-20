@@ -9,7 +9,7 @@
 - [OAS Latest](https://swagger.io/specification/)
 - [OAS 2.0](https://swagger.io/specification/v2/)
 
-### File Formats
+### Formats
 
 - [YAML](https://yaml.org/)
 - [JSON](https://www.json.org/)
