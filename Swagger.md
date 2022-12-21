@@ -26,6 +26,12 @@
 
 - [GitHub](https://github.com/OAI)
 
+## AsyncAPI Specification
+
+- Event-driven APIs
+
+### [AsyncAPI Initiative](https://www.asyncapi.com/)
+
 ## Tools
 
 - [Swagger Editor](https://swagger.io/tools/swagger-editor/)
