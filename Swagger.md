@@ -34,7 +34,7 @@
 - [OAS Latest](https://swagger.io/specification/#schema)
 - [OAS 2.0](https://swagger.io/specification/v2/#schema)
 
-#### Minimal OpenAPI document
+### Minimal OpenAPI document
 
 `openapi.yaml`
 
