@@ -51,6 +51,19 @@ paths:
           description: Default response.
 ```
 
+#### Implementation (nodejs-server)
+
+- _\<nodejs-server\>_
+  - index.js
+  - api
+    - openapi.yaml
+  - controllers
+    - **Default**.js
+      - It seems to be separated by tag name.
+  - service
+    - **Default**Service.js
+      - Implement on this code.
+
 ### [OpenAPI Initiative](https://www.openapis.org/)
 
 - [GitHub](https://github.com/OAI)
