@@ -34,6 +34,23 @@
 - [OAS Latest](https://swagger.io/specification/#schema)
 - [OAS 2.0](https://swagger.io/specification/v2/#schema)
 
+#### Minimal OpenAPI document
+
+`openapi.yaml`
+
+```yaml
+openapi: 3.0.3
+info:
+  title: Test
+  version: 0.1.0
+paths:
+  /test:
+    get:
+      responses:
+        default:
+          description: Default response.
+```
+
 ### [OpenAPI Initiative](https://www.openapis.org/)
 
 - [GitHub](https://github.com/OAI)
