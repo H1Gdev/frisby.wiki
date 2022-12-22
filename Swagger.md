@@ -63,6 +63,8 @@ paths:
   - service
     - **Default**Service.js
       - Implement on this code.
+  - node_modules
+    - [oas3-tools](https://www.npmjs.com/package/oas3-tools)
 
 ### [OpenAPI Initiative](https://www.openapis.org/)
 
