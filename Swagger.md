@@ -51,6 +51,14 @@ paths:
           description: Default response.
 ```
 
+```yaml
+# Empty Sequences
+[]
+
+# Empty Mappings
+{}
+```
+
 #### Implementation (nodejs-server)
 
 - _\<nodejs-server\>_
