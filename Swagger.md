@@ -14,7 +14,8 @@
 
 ## OpenAPI Specification (OAS)
 
-- REST(RESTful) APIs
+- RESTful APIs (REST APIs)
+  - REST(REpresentational State Transfer)
 
 ### Versions
 
