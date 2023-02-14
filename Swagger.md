@@ -84,3 +84,5 @@ paths:
 - Event-driven APIs
 
 ### [AsyncAPI Initiative](https://www.asyncapi.com/)
+
+- [GitHub](https://github.com/asyncapi)
