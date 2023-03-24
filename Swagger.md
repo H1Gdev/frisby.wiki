@@ -60,7 +60,7 @@ paths:
 {}
 ```
 
-- [Parameter Object](https://swagger.io/specification/#parameterObject)
+- [Parameter Object](https://swagger.io/specification/#parameter-object)
   - [Style Values](https://swagger.io/specification/#style-values)
 
 #### Implementation (nodejs-server)
