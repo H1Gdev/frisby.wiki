@@ -63,6 +63,12 @@ paths:
 - [Parameter Object](https://swagger.io/specification/#parameter-object)
   - [Style Values](https://swagger.io/specification/#style-values)
 
+#### [Redocly](https://redocly.com/)
+
+- bundle
+- build-docs
+- lint
+
 #### Implementation (nodejs-server)
 
 - _\<nodejs-server\>_
