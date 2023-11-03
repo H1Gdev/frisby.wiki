@@ -54,16 +54,20 @@ paths:
           description: Default response.
 ```
 
+- [Parameter Object](https://swagger.io/specification/#parameter-object)
+  - [Style Values](https://swagger.io/specification/#style-values)
+
+#### [YAML](https://yaml.org/)
+
+- Block Style
+- Flow Style
+
 ```yaml
 # Empty Sequences
 []
-
 # Empty Mappings
 {}
 ```
-
-- [Parameter Object](https://swagger.io/specification/#parameter-object)
-  - [Style Values](https://swagger.io/specification/#style-values)
 
 #### [Redocly](https://redocly.com/)
 
