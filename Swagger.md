@@ -69,6 +69,15 @@ paths:
 {}
 ```
 
+```yaml
+# Anchors
+&name
+
+# Aliases
+*name
+<<: *name
+```
+
 #### [Redocly](https://redocly.com/)
 
 - bundle
