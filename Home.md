@@ -7,12 +7,23 @@ $ git push origin v2.0.10
 ```
 
 # Relation
-* [Jest](https://facebook.github.io/jest/)
-* [cucumber](https://cucumber.io/)
+- [Jest](https://facebook.github.io/jest/)
+- [joi](https://joi.dev/)
+- [cucumber](https://cucumber.io/)
 
-* [httpbin.org](http://httpbin.org/)
+- [httpbin.org](http://httpbin.org/)
+
+## [joi](https://joi.dev/)
+
+- [any.required()](https://joi.dev/api/#anyrequired---aliases-exist)
+- [any.optional()](https://joi.dev/api/#anyoptional)
+- [any.forbidden()](https://joi.dev/api/#anyforbidden)
+- [any.allow()](https://joi.dev/api/#anyallowvalues)
+- [any.valid()](https://joi.dev/api/#anyvalidvalues---aliases-equal)
+- [any.invalid()](https://joi.dev/api/#anyinvalidvalues---aliases-disallow-not)
+- [object.unknown([allow])](https://joi.dev/api/#objectunknownallow)
 
 # Analogous
-* [Chakram](http://dareid.github.io/chakram/)
+- [Chakram](http://dareid.github.io/chakram/)
 
-* [Postman](https://www.getpostman.com/)
+- [Postman](https://www.getpostman.com/)
