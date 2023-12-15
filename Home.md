@@ -21,7 +21,8 @@ $ git push origin v2.0.10
 - [any.allow()](https://joi.dev/api/#anyallowvalues)
 - [any.valid()](https://joi.dev/api/#anyvalidvalues---aliases-equal)
 - [any.invalid()](https://joi.dev/api/#anyinvalidvalues---aliases-disallow-not)
-- [object.unknown([allow])](https://joi.dev/api/#objectunknownallow)
+- [object.unknown()](https://joi.dev/api/#objectunknownallow)
+- [ref()](https://joi.dev/api/#refkey-options)
 
 # Analogous
 - [Chakram](http://dareid.github.io/chakram/)
