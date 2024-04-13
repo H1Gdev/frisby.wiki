@@ -1,3 +1,5 @@
+# Tests
+
 # Bug Bounty
 
 - [Bugcrowd](https://www.bugcrowd.com/)
