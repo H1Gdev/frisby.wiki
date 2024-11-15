@@ -12,6 +12,7 @@ $ git push origin v2.0.10
 - [cucumber](https://cucumber.io/)
 
 - [httpbin.org](http://httpbin.org/)
+- [RequestBin](https://pipedream.com/requestbin)
 
 ## [joi](https://joi.dev/)
 
