@@ -13,6 +13,7 @@ $ git push origin v2.0.10
 
 - [httpbin.org](http://httpbin.org/)
 - [RequestBin](https://pipedream.com/requestbin)
+- [Simple echo server](https://gist.github.com/bszwej/62c327d773051816ed4949fd40c82c74)
 
 ## [joi](https://joi.dev/)
 
