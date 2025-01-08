@@ -111,6 +111,8 @@ paths:
 
 - [GitHub](https://github.com/asyncapi)
 
-# [RAML(RESTful API Modeling Language)](https://raml.org/)
+# [RAML](https://raml.org/)
+
+`RESTful API Modeling Language`
 
 [raml-spec](https://github.com/raml-org/raml-spec)
