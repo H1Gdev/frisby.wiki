@@ -8,6 +8,7 @@
 # Vulnerabilities
 
 - Information Disclosure
+- Broken Object Level Authorization (BOLA)
 
 # Security
 
