@@ -5,6 +5,11 @@
   - Grey Box
   - White Box
 
+# Security
+
+- [OWASP Foundation](https://owasp.org/)
+  - [OWASP API Security Project](https://owasp.org/www-project-api-security/)
+
 # Bug Bounty
 
 - [Bugcrowd](https://www.bugcrowd.com/)
@@ -12,4 +17,5 @@
 
 # Academy
 
-- [Web Security Academy from PortSwigger](https://portswigger.net/web-security)
+- [PortSwigger](https://portswigger.net/)
+  - [Web Security Academy](https://portswigger.net/web-security)
