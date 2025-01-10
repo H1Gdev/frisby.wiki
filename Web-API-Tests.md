@@ -5,6 +5,10 @@
   - Grey Box
   - White Box
 
+# Vulnerabilities
+
+- Information Disclosure
+
 # Security
 
 - [OWASP Foundation](https://owasp.org/)
