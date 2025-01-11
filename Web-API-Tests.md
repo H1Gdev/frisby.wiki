@@ -10,6 +10,7 @@
 - Information Disclosure
 - Broken Object Level Authorization (BOLA)
 - Broken User Authentication
+- Excessive Data Exposure
 
 # Security
 
