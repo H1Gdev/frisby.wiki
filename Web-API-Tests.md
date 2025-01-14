@@ -11,6 +11,7 @@
 - Broken Object Level Authorization (BOLA)
 - Broken User Authentication
 - Excessive Data Exposure
+- Lack of Resources and Rate Limiting
 
 # Security
 
