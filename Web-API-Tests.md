@@ -12,6 +12,7 @@
 - Broken User Authentication
 - Excessive Data Exposure
 - Lack of Resources and Rate Limiting
+- Broken Function Level Authorization (BFLA)
 
 # Security
 
