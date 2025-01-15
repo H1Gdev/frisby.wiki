@@ -34,6 +34,8 @@ $ git push origin v2.0.10
 
 - [Postman](https://www.getpostman.com/)
 
+- [Burp Suite](https://portswigger.net/burp)
+
 # [Node.js](https://nodejs.org/)
 
 ## Versions
