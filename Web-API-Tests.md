@@ -15,6 +15,7 @@
 - Broken Function Level Authorization (BFLA)
 - Mass Assignment
 - Security Misconfiguration
+- Injection Flaws
 
 # Security
 
