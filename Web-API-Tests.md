@@ -16,6 +16,7 @@
 - Mass Assignment
 - Security Misconfiguration
 - Injection Flaws
+- Improper Assets Management
 
 # Security
 
