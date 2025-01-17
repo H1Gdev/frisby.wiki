@@ -17,6 +17,7 @@
 - Security Misconfiguration
 - Injection Flaws
 - Improper Assets Management
+- Business Logic Flaws (BLF)
 
 # Security
 
