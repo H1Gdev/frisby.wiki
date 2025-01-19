@@ -34,3 +34,7 @@
 
 - [PortSwigger](https://portswigger.net/)
   - [Web Security Academy](https://portswigger.net/web-security)
+
+# Testing
+
+- [Kali Linux](https://www.kali.org/)
