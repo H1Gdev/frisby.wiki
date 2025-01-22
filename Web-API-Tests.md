@@ -38,3 +38,6 @@
 # Testing
 
 - [Kali Linux](https://www.kali.org/)
+- [Google Chrome](https://www.google.com/chrome/)
+- [Burp Suite](https://portswigger.net/burp)
+- [Postman](https://www.getpostman.com/)
