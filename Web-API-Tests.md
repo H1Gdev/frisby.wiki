@@ -41,4 +41,5 @@
 - [Google Chrome](https://www.google.com/chrome/)
   - [FoxyProxy](https://getfoxyproxy.org/)
 - [Burp Suite](https://portswigger.net/burp)
+  - `[Proxy]`-`[Intercept]`-`[Open Browser]` [Chromium](https://www.chromium.org/)
 - [Postman](https://www.getpostman.com/)
