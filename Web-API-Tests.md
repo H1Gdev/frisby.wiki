@@ -38,8 +38,8 @@
 # Testing
 
 - [Kali Linux](https://www.kali.org/)
-- [Google Chrome](https://www.google.com/chrome/)
-  - [FoxyProxy](https://getfoxyproxy.org/)
 - [Burp Suite](https://portswigger.net/burp)
   - `[Proxy]`-`[Intercept]`-`[Open Browser]` [Chromium](https://www.chromium.org/)
+- [Google Chrome](https://www.google.com/chrome/)
+  - [FoxyProxy](https://getfoxyproxy.org/)
 - [Postman](https://www.getpostman.com/)
