@@ -24,6 +24,8 @@
 - [OWASP Foundation](https://owasp.org/)
   - [OWASP API Security Project](https://owasp.org/www-project-api-security/)
 - [NVD](https://nvd.nist.gov/)
+- [JVN](https://jvn.jp/)
+  - [JVN iPedia](https://jvndb.jvn.jp/)
 
 # Bug Bounty
 
