@@ -45,6 +45,11 @@
     - `[Intercept]`-`[Open Browser]` [Chromium](https://www.chromium.org/)
   - `[Intruder]`
     - `[Positions]`
+      - `Attack type`
+        - Sniper
+        - Battering ram
+        - Pitchfork
+        - Cluster bomb
     - `[Payloads]`
 - [Google Chrome](https://www.google.com/chrome/)
   - [FoxyProxy](https://getfoxyproxy.org/)
