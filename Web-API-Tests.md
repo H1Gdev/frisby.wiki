@@ -44,6 +44,8 @@
   - `[Proxy]`
     - `[Intercept]`-`[Open Browser]` [Chromium](https://www.chromium.org/)
   - `[Intruder]`
+    - `[Positions]`
+    - `[Payloads]`
 - [Google Chrome](https://www.google.com/chrome/)
   - [FoxyProxy](https://getfoxyproxy.org/)
 - [Postman](https://www.getpostman.com/)
