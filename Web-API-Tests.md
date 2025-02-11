@@ -62,3 +62,4 @@
     - `[Scripts]`
       - Pre-request
       - Post-response
+    - `[Settings]`
