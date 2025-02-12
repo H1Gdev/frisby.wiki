@@ -54,7 +54,7 @@
 - [Google Chrome](https://www.google.com/chrome/)
   - [FoxyProxy](https://getfoxyproxy.org/)
 - [Postman](https://www.getpostman.com/)
-  - `[Request]`
+  - `HTTP`
     - `[Params]`
     - `[Authorization]`
     - `[Headers]`
@@ -63,3 +63,8 @@
       - Pre-request
       - Post-response
     - `[Settings]`
+  - `Environment`
+    - `Variable`
+      - `Type`
+      - `Initial value` shared
+      - `Current value` local
