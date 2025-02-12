@@ -65,6 +65,6 @@
     - `[Settings]`
   - `Environment`
     - `Variable`
-      - `Type`
-      - `Initial value` shared
-      - `Current value` local
+      - Type
+      - Initial value
+      - Current value
