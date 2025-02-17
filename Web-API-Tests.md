@@ -64,7 +64,7 @@
       - Post-response
     - `[Settings]`
     - Code snippet
-      - `[Code]`
+      - `Code`
   - `Collection`
     - [Public collections](https://www.postman.com/explore/collections)
     - Collection Runner
