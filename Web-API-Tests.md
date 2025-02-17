@@ -63,8 +63,8 @@
       - Pre-request
       - Post-response
     - `[Settings]`
-    - `[Code]`
-      - Code snippet
+    - Code snippet
+      - `[Code]`
   - `Collection`
     - [Public collections](https://www.postman.com/explore/collections)
     - Collection Runner
