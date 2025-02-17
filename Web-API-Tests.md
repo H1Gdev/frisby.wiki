@@ -65,6 +65,7 @@
     - `[Settings]`
   - `Collection`
     - [Public collections](https://www.postman.com/explore/collections)
+    - Collection Runner
   - `Environment`
     - `Variable`
       - Type
