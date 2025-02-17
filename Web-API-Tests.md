@@ -36,6 +36,7 @@
 
 - [PortSwigger](https://portswigger.net/)
   - [Web Security Academy](https://portswigger.net/web-security)
+- [Postman Docs](https://learning.postman.com/)
 
 # Testing
 
