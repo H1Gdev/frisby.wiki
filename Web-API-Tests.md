@@ -63,6 +63,8 @@
       - Pre-request
       - Post-response
     - `[Settings]`
+  - `Collection`
+    - [Public collections](https://www.postman.com/explore/collections)
   - `Environment`
     - `Variable`
       - Type
