@@ -76,3 +76,5 @@
       - Current value
 - [OWASP Amass](https://owasp.org/www-project-amass/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/owasp-amass/amass)
+- [Kiterunner](https://github.com/assetnote/kiterunner)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/assetnote/kiterunner)
