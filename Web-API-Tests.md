@@ -78,3 +78,5 @@
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/owasp-amass/amass)
 - [Kiterunner](https://github.com/assetnote/kiterunner)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/assetnote/kiterunner)
+- [Nikto](https://github.com/sullo/nikto)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/sullo/nikto)
