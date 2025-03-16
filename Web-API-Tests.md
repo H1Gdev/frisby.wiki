@@ -79,6 +79,8 @@
 
 - [OWASP Amass](https://owasp.org/www-project-amass/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/owasp-amass/amass)
+- [OWASP ZAP](https://www.zaproxy.org/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/zaproxy/zaproxy)
 - [Kiterunner](https://github.com/assetnote/kiterunner)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/assetnote/kiterunner)
 - [Nikto](https://github.com/sullo/nikto)
