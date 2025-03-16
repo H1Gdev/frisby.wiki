@@ -87,3 +87,5 @@
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/sullo/nikto)
 - [Wfuzz](http://wfuzz.readthedocs.io/)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/xmendez/wfuzz)
+- Arjun
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/s0md3v/Arjun)
