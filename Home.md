@@ -14,6 +14,7 @@ $ git push origin v2.0.10
 - [cucumber](https://cucumber.io/)
 
 - [httpbin.org](http://httpbin.org/)
+- [Reqres](https://reqres.in/)
 - [RequestBin](https://pipedream.com/requestbin)
 - [Simple echo server](https://gist.github.com/bszwej/62c327d773051816ed4949fd40c82c74)
 
