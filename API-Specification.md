@@ -39,7 +39,8 @@
 
 ### OpenAPI document
 
-Minimal `openapi.yaml`
+<details>
+<summary>Minimal <u>openapi.yaml</u></summary>
 
 ```yaml
 openapi: 3.0.3
@@ -53,6 +54,8 @@ paths:
         default:
           description: Default response.
 ```
+
+</details>
 
 - [Parameter Object](https://swagger.io/specification/#parameter-object)
   - [Style Values](https://swagger.io/specification/#style-values)
