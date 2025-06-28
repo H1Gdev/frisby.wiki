@@ -62,6 +62,14 @@ paths:
 
 #### [YAML](https://yaml.org/)
 
+##### Nodes
+
+- Scalar
+- Sequence
+- Mapping
+
+##### Node Styles
+
 - Block Style
 - Flow Style
 
@@ -71,6 +79,8 @@ paths:
 # Empty Mappings
 {}
 ```
+
+##### Anchors, Aliases
 
 ```yaml
 # Anchors
