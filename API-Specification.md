@@ -82,14 +82,100 @@ paths:
 
 ##### Anchors, Aliases
 
-```yaml
-# Anchors
-&name
+###### Anchors
 
-# Aliases
-*name
-<<: *name
+<details>
+<summary>Scalar</summary>
+
+```yaml
+# Scalar
+Scalar: &name
+  100
 ```
+
+Anchor Scalar Node `100`
+
+</details>
+
+<details>
+<summary>Sequence</summary>
+
+```yaml
+# Sequence
+Sequence: &name
+  - 100
+  - 200
+  - 300
+```
+
+Anchor Sequence Node `[100, 200, 300]`
+
+</details>
+
+<details>
+<summary>Mapping</summary>
+
+```yaml
+# Mapping
+Mapping: &name
+  a: 100
+  b: 200
+  c: 300
+```
+
+Anchor Mapping Node `{ a: 100, b: 200, c: 300 }`
+
+</details>
+
+###### Aliases
+
+```yaml
+Alias: *name
+```
+
+<details>
+<summary>Merge one map</summary>
+
+```yaml
+Alias:
+  <<: *name
+  d: 400
+```
+
+Alias is `{ a: 100, b: 200, c: 300, d: 400 }`
+
+</details>
+
+<details>
+<summary>Merge multiple maps</summary>
+
+```yaml
+Mapping: &name2
+  d: 400
+  e: 500
+  f: 600
+
+Alias:
+  <<: *name
+  <<: *name2
+```
+
+Alias is `{ a: 100, b: 200, c: 300, d: 400, e: 500, f: 600 }`
+
+</details>
+
+<details>
+<summary>Override</summary>
+
+```yaml
+Alias:
+  <<: *name
+  a: 800
+```
+
+Alias is `{ a: 800, b: 200, c: 300 }`
+
+</details>
 
 #### [Redocly](https://redocly.com/)
 
