@@ -80,6 +80,29 @@ paths:
 {}
 ```
 
+##### Tags
+
+<details>
+<summary>Untagged</summary>
+
+```yaml
+Scalar: 100
+```
+
+</details>
+
+<details>
+<summary>Explicit</summary>
+
+```yaml
+Scalar: !<tag:yaml.org,2002:int> 100
+
+# Shorthands
+Scalar: !!int 100
+```
+
+</details>
+
 ##### Anchors, Aliases
 
 ###### Anchors
