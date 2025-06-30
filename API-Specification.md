@@ -103,6 +103,8 @@ Scalar: !!int 100
 
 </details>
 
+[Language-Independent Types](https://yaml.org/type/)
+
 ##### Anchors, Aliases
 
 ###### Anchors
