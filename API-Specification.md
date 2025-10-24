@@ -240,3 +240,9 @@ Alias is `{ a: 800, b: 200, c: 300 }`
 `RESTful API Modeling Language`
 
 [raml-spec](https://github.com/raml-org/raml-spec)
+
+# [HTTP Status](https://developer.mozilla.org/docs/Web/HTTP/Reference/Status)
+
+## [503 Service Unavailable](https://developer.mozilla.org/ja/docs/Web/HTTP/Reference/Status/503)
+
+- server maintenance
