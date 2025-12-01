@@ -60,6 +60,10 @@ paths:
 - [Parameter Object](https://swagger.io/specification/#parameter-object)
   - [Style Values](https://swagger.io/specification/#style-values)
 
+Tips
+
+- Only `parameters`, `requestBody` and `responses` support multiple `examples`.
+
 #### [YAML](https://yaml.org/)
 
 ##### Nodes
