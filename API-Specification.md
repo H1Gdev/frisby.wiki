@@ -64,7 +64,7 @@ paths:
 
 Tips
 
-- Only `parameters`, `requestBody` and `responses` support multiple `examples`.
+- Only `parameters`, `requestBody` and `responses` support multiple [examples](https://swagger.io/docs/specification/v3_0/adding-examples/).
 
 #### [YAML](https://yaml.org/)
 
