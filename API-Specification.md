@@ -1,5 +1,7 @@
 # [Swagger](https://swagger.io/)
 
+- [Swagger Documentation](https://swagger.io/docs/)
+
 ## Tools
 
 - [Swagger Editor](https://swagger.io/tools/swagger-editor/)
