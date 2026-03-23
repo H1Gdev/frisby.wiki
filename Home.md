@@ -17,6 +17,8 @@ $ git push origin v2.0.10
 - [Reqres](https://reqres.in/)
 - [RequestBin](https://pipedream.com/requestbin)
 - [Simple echo server](https://gist.github.com/bszwej/62c327d773051816ed4949fd40c82c74)
+- [ipapi](https://ipapi.co/)
+  - [JSON](https://ipapi.com/json/)
 
 ## [joi](https://joi.dev/)
 
