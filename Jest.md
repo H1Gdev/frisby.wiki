@@ -15,3 +15,5 @@ it('Test .rejects.toThrow()', async () => {
   }).rejects.toThrow();
 });
 ```
+
+# Test Result
