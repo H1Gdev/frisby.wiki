@@ -19,3 +19,11 @@ it('Test .rejects.toThrow()', async () => {
 ```
 
 # Test Result
+
+## Report
+
+## Coverage
+
+```sh
+npm test -- --coverage
+```
