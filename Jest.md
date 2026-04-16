@@ -1,6 +1,8 @@
 [Jest](https://jestjs.io/)
 
-# [Testing Asynchronous Code](https://jestjs.io/docs/asynchronous)
+# Test Code
+
+## [Testing Asynchronous Code](https://jestjs.io/docs/asynchronous)
 
 ```js
 it('Test resolves.not.toThrow()', async () => {
