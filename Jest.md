@@ -22,6 +22,9 @@ it('Test .rejects.toThrow()', async () => {
 
 ## Report
 
+- [--reporters](https://jestjs.io/docs/cli#--reporters)
+- [Reporter options](https://jestjs.io/docs/configuration#reporters-arraymodulename--modulename-options)
+
 ## Coverage
 
 ```sh
