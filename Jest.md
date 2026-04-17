@@ -38,7 +38,14 @@ npm install jest-html-reporters --save-dev
   "jest": {
     "reporters": [
       "default",
-      "jest-html-reporters"
+      [
+        "jest-html-reporters",
+        {
+          "publicPath": "./html-report",
+          "filename": "index.html",
+          "openReport": true
+        }
+      ]
     ]
   },
 ```
