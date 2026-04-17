@@ -25,6 +25,25 @@ it('Test .rejects.toThrow()', async () => {
 - [--reporters](https://jestjs.io/docs/cli#--reporters)
 - [Reporter options](https://jestjs.io/docs/configuration#reporters-arraymodulename--modulename-options)
 
+### jest-junit
+
+```sh
+npm install --save-dev jest-junit
+```
+
+```json
+  "jest": {
+    "reporters": [
+      "default",
+      "jest-junit"
+    ]
+  },
+  "jest-junit": {
+    "outputDirectory": "<rootDir>/reports",
+    "outputName": "results.xml"
+  }
+```
+
 ## Coverage
 
 ```sh
