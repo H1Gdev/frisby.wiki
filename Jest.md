@@ -25,13 +25,31 @@ it('Test .rejects.toThrow()', async () => {
 - [--reporters](https://jestjs.io/docs/cli#--reporters)
 - [Reporter options](https://jestjs.io/docs/configuration#reporters-arraymodulename--modulename-options)
 
+### jest-html-reporters
+
+- [![Latest](https://img.shields.io/npm/v/jest-html-reporters)](https://www.npmjs.com/package/jest-html-reporters)
+  [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/Hazyzh/jest-html-reporters)
+
+```sh
+npm install jest-html-reporters --save-dev
+```
+
+```json
+  "jest": {
+    "reporters": [
+      "default",
+      "jest-html-reporters"
+    ]
+  },
+```
+
 ### jest-junit
 
 - [![Latest](https://img.shields.io/npm/v/jest-junit)](https://www.npmjs.com/package/jest-junit)
   [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/jest-community/jest-junit)
 
 ```sh
-npm install --save-dev jest-junit
+npm install jest-junit --save-dev
 ```
 
 ```json
