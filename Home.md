@@ -53,4 +53,4 @@ Node Package Manager
 
 ### [npx](https://docs.npmjs.com/cli/commands/npx)
 
-node package executer
+Node Package Executor
