@@ -21,6 +21,14 @@ it('Test .rejects.toThrow()', async () => {
 });
 ```
 
+### Repeat N times
+
+```js
+it.each(Array(3).fill(null))('Repeat 3 times', () => {
+  // Test.
+});
+```
+
 ## Test Result
 
 ### Report
