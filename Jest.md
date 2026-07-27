@@ -24,7 +24,7 @@ it('Test .rejects.toThrow()', async () => {
 ### Repeat N times
 
 ```js
-it.each(Array(3).fill(null))('Repeat 3 times', () => {
+it.each([...Array(3).keys()])('%i times', (n) => {
   // Test.
 });
 ```
