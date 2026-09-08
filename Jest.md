@@ -29,6 +29,21 @@ it.each([...Array(3).keys()])('%i times', (n) => {
 });
 ```
 
+### test if
+
+```js
+const testif = condition => condition ? test : test.skip;
+const itif = condition => condition ? it : it.skip;
+
+itif(true)('test', () => {
+  // Test.
+});
+
+itif(false)('skip test', () => {
+  // Test.
+});
+```
+
 ## Test Result
 
 ### Report
