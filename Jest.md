@@ -43,6 +43,7 @@ itif(false)('skip test', () => {
   // Test.
 });
 ```
+- cannot be used with `test.each`...
 
 ## Test Result
 
